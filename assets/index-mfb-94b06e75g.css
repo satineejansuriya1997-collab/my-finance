@@ -356,3 +356,6 @@ html.mfb-v2 .glass-dock{bottom:calc(env(safe-area-inset-bottom) + 96px)!importan
 .v2-list>.v2-rowbtn:last-child{border-bottom:0}
 .v2-rowbtn .v2-tx{border-bottom:0}
 .v2-rowedit{list-style:none;padding:4px 0 14px;border-bottom:1px solid var(--line)}
+
+.mfb-days7{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mfb-d7{padding:0 6px;white-space:nowrap}
